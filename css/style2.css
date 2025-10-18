@@ -1,0 +1,18 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+h1{
+    display:flex;
+    min-width: 1320px;
+    justify-content: center;
+    background-color: aqua;
+    border: 2px solid rgb(36, 105, 82);
+}
+div{
+    display:flex;
+    max-width: 500px;
+}
+.content-hidden{
+    display: none;
+}

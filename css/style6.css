@@ -1,0 +1,82 @@
+body{
+    padding: 0;
+    margin: 0;
+    background: #f3f3f3;
+    justify-content: center;
+}
+.calculator{
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    width: 320px;
+    text-align: center;
+}
+h1{
+    display:flex;
+    min-width: 1320px;
+    justify-content: center;
+    background-color: aqua;
+    border: 2px solid rgb(36, 105, 82);
+}
+ul{
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+.btn{
+    display: flex;
+    justify-content: center;
+}
+.box{
+    width:500px;
+    height:500px;
+    background-color: lightgreen;
+    margin: 50px auto;
+    transition: background-color 0.3s ease;
+    border-radius: 12px;
+}
+
+input[type="number"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+button {
+    width: 48%;
+    padding: 10px 0;
+    margin-top: 8px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+
+.add { background: lightblue; }
+.subtract { background: lightblue; }
+.multiply { background: lightblue; }
+.divide { background: lightblue; color: white; }
+
+#result {
+    margin-top: 20px;
+    padding: 10px;
+    background: #84a6c7;
+    border-radius: 6px;
+    font-weight: bold;
+}
